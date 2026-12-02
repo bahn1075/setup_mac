@@ -1,0 +1,14 @@
+mac os 재구성을 위한 정리 내용
+- (중요) singbox 디렉토리 백업!!
+- ubuntu setup 파일의 mac os 화
+- (중요) karabiner 설정 백업 및 적용
+- brew dump 기능을 활용한 brew 목록 및 설정 백업 및 복구
+- cron job (없음)
+- ghostty 설정 백업 및 적용
+- tailscale 'mac'으로 재등록
+- (백업 가능시) 비주얼과 관련된 mac os 설정
+- (백업 가능시) 키보드 및 트랙패드와 관련된 mac os 설정. 특히 mission control.
+- 철수전까지 가급적 주요 config를 git 디렉토리 원본, 홈디렉토리에서는 ln -s 소프트링크로 대체
+- 주요 key 파일과 pem 파일은 git 아닌 다른 방식으로 백업
+- .ssh 디렉토리 내용 백업
+- codex 나 claude를 통해 설정된 custom 시작 프로그램들 조사 후 백업
